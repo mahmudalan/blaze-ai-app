@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "981986620452",
+    "firebase_url": "https://acin-blazeai-default-rtdb.firebaseio.com",
+    "project_id": "acin-blazeai",
+    "storage_bucket": "acin-blazeai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981986620452:android:7a46f39c1b949cae9bd4b1",
+        "android_client_info": {
+          "package_name": "com.example.blazeai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfbJcLJCvjgc9GGvmur8wGXkf3_0CuDYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
